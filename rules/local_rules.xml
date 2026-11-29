@@ -1,0 +1,10 @@
+<group name="local,syscheck,custom_fim,">
+  <rule id="100001" level="12">
+    <if_sid>550,553,554</if_sid>
+    <match type="pcre2">(?i)lab_watch.*(password|secret|credential)</match>
+    <description>CRITICAL: Sensitive credential file tampered with in lab_watch</description>
+    <mitre>
+      <id>T1552</id>
+    </mitre>
+  </rule>
+</group>
